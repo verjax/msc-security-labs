@@ -1,0 +1,11 @@
+---
+- name: Install auditd
+  apt:
+    name: auditd
+    state: present
+
+- name: Ensure auditd is enabled
+  systemd:
+    name: auditd
+    enabled: yes
+    state: started

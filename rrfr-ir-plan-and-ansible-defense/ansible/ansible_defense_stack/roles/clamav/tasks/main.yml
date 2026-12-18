@@ -1,0 +1,10 @@
+---
+- name: Install ClamAV and update DB
+  apt:
+    name:
+      - clamav
+      - clamav-freshclam
+    state: present
+
+- name: Ensure ClamAV is up to date
+  command: freshclam

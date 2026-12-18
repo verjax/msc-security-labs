@@ -1,0 +1,20 @@
+---
+- name: Download and install Sysmon for Linux (if supported)
+  shell: |
+    apt install -y unzip libcap2-bin gcc make
+    curl -L -o sysmon.tar.gz https://github.com/Sysinternals/SysmonForLinux/releases/latest/download/sysmonforlinux.tar.gz
+    tar -xzf sysmon.tar.gz
+    cd sysmonforlinux
+    make && make install
+  args:
+    creates: /usr/local/bin/sysmon
+
+- name: Deploy Sysmon config (minimal)
+  copy:
+    src: sysmon-config.xml
+    dest: /etc/sysmon-config.xml
+
+- name: Start Sysmon
+  shell: sysmon -accepteula -i /etc/sysmon-config.xml
+  args:
+    creates: /etc/sysmon.pid

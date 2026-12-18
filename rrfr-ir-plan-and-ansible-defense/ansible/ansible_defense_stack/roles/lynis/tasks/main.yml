@@ -1,0 +1,14 @@
+---
+- name: Install Lynis
+  apt:
+    name: lynis
+    state: present
+
+- name: Run a baseline Lynis audit (optional)
+  command: lynis audit system
+  register: lynis_output
+  ignore_errors: true
+
+- name: Print Lynis output
+  debug:
+    var: lynis_output.stdout_lines

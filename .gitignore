@@ -1,0 +1,7 @@
+# never commit lab credentials or inventories
+*.ini
+.vault_pass*
+**/vault.yml
+*.env
+.env*
+.idea/

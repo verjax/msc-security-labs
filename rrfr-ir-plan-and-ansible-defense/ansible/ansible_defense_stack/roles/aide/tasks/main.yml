@@ -1,0 +1,16 @@
+---
+- name: Install AIDE
+  apt:
+    name: aide
+    state: present
+
+- name: Initialize AIDE database
+  command: aideinit creates=/var/lib/aide/aide.db.new
+  args:
+    creates: /var/lib/aide/aide.db.new
+
+- name: Move AIDE database into place
+  copy:
+    src: /var/lib/aide/aide.db.new
+    dest: /var/lib/aide/aide.db.gz
+    remote_src: yes

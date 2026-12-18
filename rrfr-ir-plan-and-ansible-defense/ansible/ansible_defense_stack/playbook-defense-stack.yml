@@ -1,0 +1,21 @@
+---
+# Deploys a comprehensive security stack for Linux servers
+
+- name: Harden and Monitor Linux Servers
+  hosts: all
+  become: yes
+  vars:
+    ufw_allowed_ports:
+      - 22
+      - 80
+      - 443
+
+  roles:
+    - role: firewall
+    - role: fail2ban
+    - role: auditd
+    - role: aide
+    - role: clamav
+    - role: wazuh-agent
+    - role: lynis
+    - role: sysmon-linux  # Optional, depends on kernel and distro
