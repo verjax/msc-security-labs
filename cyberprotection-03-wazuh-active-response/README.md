@@ -83,12 +83,12 @@ Web-attack response chain (transcribed from the screenshots, 27 Dec 2025, about 
 
 **Malware file, detection worked:** FIM picked up the new file, the manager sent its hash to VirusTotal, and rule 87105 fired at level 12.
 
-**Malware file, response did not work:** `remove-threat.exe` never removed the file, despite several attempts. The report records this as an unresolved failure.
+**Malware file, response: recorded as failed in the report, later removed by the script.** At the time of writing, the report recorded `remove-threat.exe` as not removing the file despite several attempts. By the author's account, `remove-threat.exe` had been copied into the agent's `active-response\bin` folder and the manager restarted after the `ossec.conf` edit. The "File deleted." event at 19:16:34 on 27 Dec, after the VirusTotal alert, was the active response removing the file.
 
-Leads for the failure, seen in the screenshots but **not confirmed**:
-- The agent-side screenshot shows only `remove-threat.py` and `.spec` in the user profile. For the `<executable>` to run, `remove-threat.exe` has to be in the agent's `active-response\bin` folder, and no screenshot shows it there.
-- The `ossec.conf` editor title shows `ossec.conf *`, meaning unsaved changes at the time of the screenshot. Whether the file was saved and the manager restarted afterwards isn't recorded.
-- The event list shows a "File deleted." event at 19:16:34 on 27 Dec, after the VirusTotal alert. The report doesn't say whether that was a manual deletion or the script.
+What the evidence does and doesn't show:
+- The screenshots show only `remove-threat.py` and `.spec` in the user profile, not the `.exe` in `active-response\bin`.
+- The `ossec.conf` screenshot shows unsaved changes (`ossec.conf *`). The restart isn't captured.
+- No screenshot shows the matching active-response log line (`active-responses.log`) for the deletion, which is what would tie the event to the script.
 
 ## ATT&CK mapping
 
@@ -104,11 +104,11 @@ Observed: an IP-reputation CDB list plus a custom rule plus `firewall-drop` give
 
 Proposed, not tested:
 - Alert when an active response *should* have run but didn't: rule 87105 fires and no "Successfully removed threat" line follows in `active-responses.log` within N minutes. Without that check, a failed response stays invisible, as it did here.
-- IP and hash reputation only catch known infrastructure and files. The attacker IP had to be on the list (here a lab address, presumably added on purpose). For real coverage, add behavioural web rules, e.g. Wazuh's 31100-series web attack rules or request-rate thresholds.
+- IP and hash reputation only catch known infrastructure and files. The attacker IP had to be on the list (here a lab address, added to the list by hand as part of the lab setup). For real coverage, add behavioural web rules, e.g. Wazuh's 31100-series web attack rules or request-rate thresholds.
 - Hash lookups only catch known files. Pair them with behaviour, e.g. downloads by `powershell.exe` (Sysmon EID 3 and EID 11) into user folders.
 
 ## Lessons learned
 
-- Automated response is a deployment problem as much as a rule problem. A correct rule with a missing executable fails silently.
+- Automated response is a deployment problem as much as a rule problem. A correct rule fails silently if the executable isn't deployed on the agent or the manager wasn't restarted, so check both before debugging the rule.
 - Every playbook step needs its own verification signal, so you can tell "the alert fired" apart from "the response ran".
 - API keys end up in screenshots and config files. Redact them in reports and rotate any key that was ever captured in one.

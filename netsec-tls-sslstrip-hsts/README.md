@@ -69,7 +69,7 @@ Screenshots are from the original report. Secrets were covered with grey boxes b
 
 - **SSL stripping worked.** The victim loaded `http://cs.com` with a "Not Secure" warning, and Bettercap captured the HTTP traffic in plaintext.
 - **HSTS:** nginx sent the header, but **Firefox didn't store the policy** because the certificate was self-signed. So in this lab HSTS couldn't be shown to block the attack. The report concludes that with a CA-signed certificate, HSTS would stop stripping after the first secure visit.
-- The objectives also listed capturing and decrypting TLS traffic. That part isn't in the report text.
+- The objectives also listed capturing and decrypting TLS traffic. That was done, but no evidence was kept and the report doesn't cover it, so it isn't written up here.
 
 ## ATT&CK mapping
 

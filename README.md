@@ -10,7 +10,7 @@ Each lab folder uses the same structure: Objective, Environment, Steps, Evidence
 |---|---|---|
 | [cyberprotection-01-wazuh-suricata-correlation](cyberprotection-01-wazuh-suricata-correlation/) | Cyberprotection Systems (UGR) | Wazuh + Sysmon + Suricata, log-to-alert tracing, custom IDS rules |
 | [cyberprotection-02-atomic-red-team-emulation](cyberprotection-02-atomic-red-team-emulation/) | Cyberprotection Systems (UGR) | Atomic Red Team: T1048.003, T1486, T1003. IcedID pcap replay |
-| [cyberprotection-03-wazuh-active-response](cyberprotection-03-wazuh-active-response/) | Cyberprotection Systems (UGR) | IP-reputation auto-block, VirusTotal + FIM, active response (incl. a failed one) |
+| [cyberprotection-03-wazuh-active-response](cyberprotection-03-wazuh-active-response/) | Cyberprotection Systems (UGR) | IP-reputation auto-block, VirusTotal + FIM, active response (failed at first) |
 | [rrfr-ir-plan-and-ansible-defense](rrfr-ir-plan-and-ansible-defense/) | Reaction & Response (VU) | NIST IR plan, auditd/YARA/Ansible defence and malware-response automation |
 | [eh-idle-scan](eh-idle-scan/) | Ethical Hacking (UGR) | Nmap idle scan with pcaps |
 | [eh-badstore-web](eh-badstore-web/) | Ethical Hacking (UGR) | SQLi, cookie forgery, stored XSS, price tampering |

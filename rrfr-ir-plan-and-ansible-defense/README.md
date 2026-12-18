@@ -1,7 +1,7 @@
 # Incident response plan, Linux IR toolkit and Ansible defence automation
 
 Course: Reaction and Response to Failures and Recovery (RRFR). Vilnius University, 2025.
-Author: Christopher Nyandoro.
+Author: Christopher Nyandoro. The IR plan was written in Word starting from an existing document, so its file metadata names a different author.
 
 ## Objective
 
@@ -48,9 +48,9 @@ Write an incident response plan for a fictional company (Auritech Inc.), then ba
 
 ## Evidence
 
-- `Incident Response Plan.V1.0.pdf` and appendices A–C. These stay in the private source folder until you decide whether to publish the plan.
+- The IR plan itself (`Incident Response Plan.V1.0.pdf` and appendices A–C) is not published. This write-up only summarises it.
 - The Ansible code and toolkit in this folder, exactly as submitted.
-- **No run logs or screenshots of the playbooks running were found**.
+- The playbooks were run against the lab servers, but **no run logs or screenshots were kept**.
 
 ## Findings
 
