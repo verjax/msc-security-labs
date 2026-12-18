@@ -33,6 +33,8 @@ A single Ubuntu/Debian VM (root filesystem `/dev/vda1`), with `libpam-pwquality`
 
 ## Evidence
 
+**Report:** [report.pdf](report.pdf), the submitted report. Pages 5, 6 and 8 are flattened to images with the password hashes and the Google Authenticator secret, QR code and scratch codes covered. Text on those pages is not selectable.
+
 Screenshots are from the original report. Secrets were covered with grey boxes before committing.
 
 - [fig-009.png](evidence/fig-009.png): /etc/passwd with secureuser

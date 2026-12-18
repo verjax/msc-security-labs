@@ -27,6 +27,8 @@ Additions for this lab:
 
 ## Evidence
 
+**Report:** [report.pdf](report.pdf), the submitted report, re-exported from the original document. No redaction was needed.
+
 Screenshots are from the original report. Secrets were covered with grey boxes before committing (none were needed in this lab).
 
 - [fig01.png](evidence/fig01.png): PowerShell 7.5.4 on Windows 10 ($PSVersionTable)

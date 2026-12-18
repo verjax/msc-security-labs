@@ -26,7 +26,8 @@ Attack BadStore, a deliberately vulnerable shop that runs in a local VM, and ans
 
 ## Evidence
 
-- Report PDF with the answers (in the private source folder)
+**Report:** [report.pdf](report.pdf), the submitted report, unchanged. It contains only BadStore's built-in lab data.
+
 - Raw working notes (`ChallengeWebHackingSolutions.txt`)
 - The cookie values and hashes quoted above. All are BadStore's built-in lab data.
 

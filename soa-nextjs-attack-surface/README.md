@@ -39,7 +39,7 @@ It then reports the findings as a PDF.
 ## Evidence
 
 - Source code, examples and meeting minutes: [verjax/attack-surface](https://github.com/verjax/attack-surface)
-- Project report (`doc/_MICAC25__NAS___Next_js_Attack_Surface.pdf` in the repo), tutorial and slides
+- [Project report](https://github.com/verjax/attack-surface/blob/main/doc/_MICAC25__NAS___Next_js_Attack_Surface.pdf), tutorial and slides in the code repo
 - `nextjs-vuln` commits, including "Add vulnerable nextjs code" on 25 May 2025
 - Peer reviews of the project, from the course's peer-review round
 

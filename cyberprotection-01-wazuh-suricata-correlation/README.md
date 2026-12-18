@@ -40,6 +40,8 @@ The full rule text is in [fig18](evidence/fig18.png). In Suricata, `depth` count
 
 ## Evidence
 
+**Report:** [report.pdf](report.pdf), the submitted report, re-exported from the original document. No redaction was needed.
+
 Screenshots are from the original report. Secrets were covered with grey boxes before committing (none were needed in this lab).
 
 - [fig01.png](evidence/fig01.png): Lab topology: Wazuh manager 10.10.10.1, Linux agent, Windows agent, Kali attacker

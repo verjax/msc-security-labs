@@ -24,9 +24,11 @@ Run an Nmap idle scan from Kali against a target through a "zombie" host, so the
 
 ## Evidence
 
+**Report:** [report.pdf](report.pdf), the submitted report, unchanged.
+
 - [`evidence/kali_idle_scan.pcapng`](evidence/kali_idle_scan.pcapng): attacker-side capture (dumpcap, Wireshark 4.4.0)
 - [`evidence/windows_zombie_perspective.pcap`](evidence/windows_zombie_perspective.pcap): zombie-side capture
-- Report screenshots of the `nmap -O` output for both hosts (in the private source report)
+- Report screenshots of the `nmap -O` output for both hosts (in the report)
 
 Packets cited in the report:
 

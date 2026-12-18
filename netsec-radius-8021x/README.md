@@ -26,9 +26,11 @@ Replace a pre-shared Wi-Fi key with 802.1X: a FreeRADIUS server authenticates ea
 
 ## Evidence
 
+**Report:** [report.pdf](report.pdf), the submitted report, co-written with Shashank Mishra. Pages 3–6, 8 and 9 are flattened to images with the Wi-Fi and RADIUS passwords, client secrets, user passwords, MAC addresses, SSID and CA organisation name covered. Text on those pages is not selectable.
+
 Screenshots are from the original report. Secrets were covered with grey boxes before committing. This is a selection of the 19 screenshots. Left out: the SSID and LAN pages and the debug-log screenshots, because they show device MAC addresses, the SSID and MS-MPPE session keys. `radius-capture.pcap` and `radius_connection.txt` also stay private for the same reason.
 
-The custom CA organisation name is also covered in figs 15–17 until question 15 in [QUESTIONS.md](../QUESTIONS.md#netsec-radius) is settled.
+The custom CA organisation name is also covered in figs 15–17 until the open question about it in [QUESTIONS.md](../QUESTIONS.md#netsec-radius) is settled.
 
 - [fig01.png](evidence/fig01.png): Router DHCP settings
 - [fig03.png](evidence/fig03.png): Router set to WPA2-Enterprise with RADIUS server 192.168.0.2:1812 (**Wi-Fi and RADIUS passwords redacted**)

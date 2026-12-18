@@ -38,6 +38,8 @@ The lab from [Lab 1](../cyberprotection-01-wazuh-suricata-correlation/): Wazuh m
 
 ## Evidence
 
+**Report:** [report.pdf](report.pdf), the submitted report, re-exported with the VirusTotal API key covered in the section 6a screenshot.
+
 Screenshots are from the original report. Secrets were covered with grey boxes before committing. The VirusTotal API key in fig09 is covered; it belonged to a school account that has since been deleted.
 
 - [fig01.png](evidence/fig01.png): Apache installed on the Linux agent

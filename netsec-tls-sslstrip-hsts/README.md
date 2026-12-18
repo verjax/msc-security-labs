@@ -28,6 +28,8 @@ Deploy HTTPS on nginx, compare TLS 1.2 and TLS 1.3 sessions with OpenSSL, run an
 
 ## Evidence
 
+**Report:** [report.pdf](report.pdf), the submitted report, co-written with Shashank Mishra. Re-exported with a personal email address covered in the certificate screenshots.
+
 Screenshots are from the original report. Secrets were covered with grey boxes before committing. Only a personal email address in the certificate subject needed covering.
 
 - [fig01.png](evidence/fig01.png): nginx service status
