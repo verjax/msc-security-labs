@@ -84,7 +84,3 @@ Proposed, not built or tested in this lab:
 - "We have the log" is not "we detect it". ART made that gap concrete for DNS exfiltration.
 - Coverage is per platform: T1003 had no Linux tests at all, so Linux credential-access coverage has to come from other techniques.
 - The network IDS identified the pcap's campaign immediately, but only because the domain was already in the ET ruleset.
-
-## Open questions
-
-See [../QUESTIONS.md](../QUESTIONS.md#cyberprotection-02).

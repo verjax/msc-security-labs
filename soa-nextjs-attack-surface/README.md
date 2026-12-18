@@ -55,7 +55,7 @@ As reported in the project report:
   - no benchmark against other tools
   - no IDE or SOAR integration
 
-The report gives two different totals for the community scan (163 in §3.2 and 178 in §4.1); see questions.
+The report gives two different totals for the community scan (163 in §3.2 and 178 in §4.1).
 
 ## ATT&CK mapping
 
@@ -82,7 +82,3 @@ NAS is a shift-left control, and the same thinking carries over to detection eng
 - Choosing a data source mattered more than the code. Swapping hand-built NVD matching for OSV batch queries solved the accuracy problem.
 - "Detected in 100% of projects" also says the signal has little discrimination. Without severity or reachability, every repo gets flagged, and alert fatigue is the predictable result.
 - Building the evaluation harness early is what turned the project into numbers someone else can check.
-
-## Open questions
-
-See [../QUESTIONS.md](../QUESTIONS.md#soa-nas).

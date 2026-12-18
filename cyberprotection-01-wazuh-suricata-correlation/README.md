@@ -121,7 +121,3 @@ Proposed, not tested in this lab:
 - Most of a SIEM's value sits in its decoders. The same line in `auth.log` becomes searchable, classified and compliance-mapped only because the sudo decoder pulls out user, target and command.
 - Default severities (level 3 everywhere here) say little about risk. Severity has to come from correlation or local context.
 - Testing a custom IDS rule means generating the exact traffic it targets (curl/wget from Kali) and confirming it end to end, from sensor to SIEM.
-
-## Open questions
-
-See [../QUESTIONS.md](../QUESTIONS.md#cyberprotection-01).

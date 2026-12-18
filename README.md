@@ -2,7 +2,7 @@
 
 Lab write-ups from the Arqus joint MSc in International Cybersecurity and Cyberintelligence (Padua, Vilnius, Granada, Minho; 2024–2026), with a focus on detection engineering: telemetry, ATT&CK mapping, IDS/SIEM rules and adversary emulation.
 
-Each lab folder uses the same structure: Objective, Environment, Steps, Evidence, Findings, ATT&CK mapping, Detection opportunities, Lessons learned. Only what the original lab evidence supports is written as a result. Ideas that were not tested are labelled **proposed**, and gaps are listed in [QUESTIONS.md](QUESTIONS.md).
+Each lab folder uses the same structure: Objective, Environment, Steps, Evidence, Findings, ATT&CK mapping, Detection opportunities, Lessons learned. Only what the original lab evidence supports is written as a result. Ideas that were not tested are labelled **proposed**, and gaps in the evidence are stated where they occur.
 
 ## Labs
 

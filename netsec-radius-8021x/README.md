@@ -30,7 +30,7 @@ Replace a pre-shared Wi-Fi key with 802.1X: a FreeRADIUS server authenticates ea
 
 Screenshots are from the original report. Secrets were covered with grey boxes before committing. This is a selection of the 19 screenshots. Left out: the SSID and LAN pages and the debug-log screenshots, because they show device MAC addresses, the SSID and MS-MPPE session keys. `radius-capture.pcap` and `radius_connection.txt` also stay private for the same reason.
 
-The custom CA organisation name is also covered in figs 15–17 until the open question about it in [QUESTIONS.md](../QUESTIONS.md#netsec-radius) is settled.
+The custom CA organisation name is also covered in figs 15–17.
 
 - [fig01.png](evidence/fig01.png): Router DHCP settings
 - [fig03.png](evidence/fig03.png): Router set to WPA2-Enterprise with RADIUS server 192.168.0.2:1812 (**Wi-Fi and RADIUS passwords redacted**)
@@ -64,7 +64,7 @@ Excerpt from the debug log (MAC addresses and SSID removed):
 - The client offered TLS 1.3 in its ClientHello, and the server answered with TLS 1.2. The server's TLS settings limited the inner tunnel to 1.2.
 - The server capture contains only RADIUS. EAPOL frames travel between the supplicant and the authenticator, so they're invisible from the server.
 - Realm handling (`suffix`) was checked but not configured. With realms configured, the username would have been looked up per realm, which matters in corporate setups.
-- **Discrepancy:** the certificate in the logged `Access-Challenge` decodes as FreeRADIUS's default *Example Certificate Authority* ("Example Inc.", `admin@example.org`), not the custom CA from step 2. The capture may have been taken before the custom certificates were in use (see questions).
+- **Discrepancy:** the certificate in the logged `Access-Challenge` decodes as FreeRADIUS's default *Example Certificate Authority* ("Example Inc.", `admin@example.org`), not the custom CA from step 2. The capture may have been taken before the custom certificates were in use.
 
 ## ATT&CK mapping
 
@@ -87,7 +87,3 @@ Proposed:
 
 - 802.1X moves Wi-Fi from "who knows the key" to "who is this user". That is mostly a telemetry upgrade: every association becomes an attributable log event.
 - Verify the certificate actually served on the wire, not just the config files. The debug log shows a different CA from the one configured.
-
-## Open questions
-
-See [../QUESTIONS.md](../QUESTIONS.md#netsec-radius).

@@ -81,7 +81,3 @@ Each hardening step creates a log source:
 
 - Hardening and detection go together. Every control in this lab either blocks a technique or produces the log that reveals it.
 - Convenience settings (`NOPASSWD`, `PasswordAuthentication yes`) quietly undo some of the hardening and should be written down as accepted risks.
-
-## Open questions
-
-See [../QUESTIONS.md](../QUESTIONS.md#os-linux-hardening).

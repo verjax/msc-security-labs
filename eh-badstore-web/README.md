@@ -66,7 +66,3 @@ Proposed; no logging was collected in this challenge:
 
 - Decoding every cookie is a quick win. Two of the six answers fell out of a Base64 decode.
 - Anything the client can edit (role, price) has to be checked again on the server. These flaws are invisible to signature-based network detection and need application logging.
-
-## Open questions
-
-See [../QUESTIONS.md](../QUESTIONS.md#eh-badstore-web).

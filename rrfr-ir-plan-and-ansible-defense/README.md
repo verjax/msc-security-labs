@@ -50,7 +50,7 @@ Write an incident response plan for a fictional company (Auritech Inc.), then ba
 
 - `Incident Response Plan.V1.0.pdf` and appendices A–C. These stay in the private source folder until you decide whether to publish the plan.
 - The Ansible code and toolkit in this folder, exactly as submitted.
-- **No run logs or screenshots of the playbooks running were found** (see questions).
+- **No run logs or screenshots of the playbooks running were found**.
 
 ## Findings
 
@@ -88,7 +88,3 @@ These come from reviewing the code. The playbooks were not re-run for this write
 - An IR plan is only as fast as its tooling. Writing the playbooks exposed which plan steps are actually automatable (isolation, evidence collection) and which stay human (stakeholder notification).
 - Credentials leak in infra-as-code: the source folder had plaintext inventory passwords and the vault password next to the vaults. Inventories and `.vault_pass` must be kept out of version control from day one.
 - Code that's referenced but missing, and empty roles, show the workflow was a prototype. A run log per phase would have caught that.
-
-## Open questions
-
-See [../QUESTIONS.md](../QUESTIONS.md#rrfr).

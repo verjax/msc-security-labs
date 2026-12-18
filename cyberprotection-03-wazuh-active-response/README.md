@@ -104,7 +104,7 @@ Observed: an IP-reputation CDB list plus a custom rule plus `firewall-drop` give
 
 Proposed, not tested:
 - Alert when an active response *should* have run but didn't: rule 87105 fires and no "Successfully removed threat" line follows in `active-responses.log` within N minutes. Without that check, a failed response stays invisible, as it did here.
-- IP and hash reputation only catch known infrastructure and files. The attacker IP had to be on the list (here a lab address, presumably added on purpose; see questions). For real coverage, add behavioural web rules, e.g. Wazuh's 31100-series web attack rules or request-rate thresholds.
+- IP and hash reputation only catch known infrastructure and files. The attacker IP had to be on the list (here a lab address, presumably added on purpose). For real coverage, add behavioural web rules, e.g. Wazuh's 31100-series web attack rules or request-rate thresholds.
 - Hash lookups only catch known files. Pair them with behaviour, e.g. downloads by `powershell.exe` (Sysmon EID 3 and EID 11) into user folders.
 
 ## Lessons learned
@@ -112,7 +112,3 @@ Proposed, not tested:
 - Automated response is a deployment problem as much as a rule problem. A correct rule with a missing executable fails silently.
 - Every playbook step needs its own verification signal, so you can tell "the alert fired" apart from "the response ran".
 - API keys end up in screenshots and config files. Redact them in reports and rotate any key that was ever captured in one.
-
-## Open questions
-
-See [../QUESTIONS.md](../QUESTIONS.md#cyberprotection-03).

@@ -62,7 +62,3 @@ Not tested in the lab; derived from the captures:
 
 - Check the zombie's preconditions first. The planned Linux zombie failed the IP ID test, and swapping roles saved the exercise.
 - Idle scans defeat naive source-IP attribution, which is why scan detections should tell analysts to check the zombie, not just block the source.
-
-## Open questions
-
-See [../QUESTIONS.md](../QUESTIONS.md#eh-idle-scan).
