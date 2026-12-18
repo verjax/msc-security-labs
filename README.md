@@ -6,18 +6,18 @@ Each lab folder uses the same structure: Objective, Environment, Steps, Evidence
 
 ## Labs
 
-| Lab | Course | Focus | Detection-engineering relevance |
-|---|---|---|---|
-| [cyberprotection-01-wazuh-suricata-correlation](cyberprotection-01-wazuh-suricata-correlation/) | Cyberprotection Systems (UGR) | Wazuh + Sysmon + Suricata, log-to-alert tracing, custom IDS rules | High |
-| [cyberprotection-02-atomic-red-team-emulation](cyberprotection-02-atomic-red-team-emulation/) | Cyberprotection Systems (UGR) | Atomic Red Team: T1048.003, T1486, T1003. IcedID pcap replay | High |
-| [cyberprotection-03-wazuh-active-response](cyberprotection-03-wazuh-active-response/) | Cyberprotection Systems (UGR) | IP-reputation auto-block, VirusTotal + FIM, active response (incl. a failed one) | High |
-| [rrfr-ir-plan-and-ansible-defense](rrfr-ir-plan-and-ansible-defense/) | Reaction & Response (VU) | NIST IR plan, auditd/YARA/Ansible defence and malware-response automation | High |
-| [eh-idle-scan](eh-idle-scan/) | Ethical Hacking (UGR) | Nmap idle scan with pcaps | Medium |
-| [eh-badstore-web](eh-badstore-web/) | Ethical Hacking (UGR) | SQLi, cookie forgery, stored XSS, price tampering | Medium |
-| [netsec-radius-8021x](netsec-radius-8021x/) | Network Security (UGR) | FreeRADIUS PEAP/MSCHAPv2, auth log analysis | Medium |
-| [netsec-tls-sslstrip-hsts](netsec-tls-sslstrip-hsts/) | Network Security (UGR) | TLS 1.2/1.3, Bettercap SSL stripping, HSTS | Medium |
-| [os-linux-hardening](os-linux-hardening/) | OS Security (VU) | PAM, faillock, TOTP MFA, sudo, ACLs, attributes | Medium |
-| [soa-nextjs-attack-surface](soa-nextjs-attack-surface/) | Security of Applications (VU) | Go SAST + dependency scanner for Next.js | Medium |
+| Lab | Course | Focus |
+|---|---|---|
+| [cyberprotection-01-wazuh-suricata-correlation](cyberprotection-01-wazuh-suricata-correlation/) | Cyberprotection Systems (UGR) | Wazuh + Sysmon + Suricata, log-to-alert tracing, custom IDS rules |
+| [cyberprotection-02-atomic-red-team-emulation](cyberprotection-02-atomic-red-team-emulation/) | Cyberprotection Systems (UGR) | Atomic Red Team: T1048.003, T1486, T1003. IcedID pcap replay |
+| [cyberprotection-03-wazuh-active-response](cyberprotection-03-wazuh-active-response/) | Cyberprotection Systems (UGR) | IP-reputation auto-block, VirusTotal + FIM, active response (incl. a failed one) |
+| [rrfr-ir-plan-and-ansible-defense](rrfr-ir-plan-and-ansible-defense/) | Reaction & Response (VU) | NIST IR plan, auditd/YARA/Ansible defence and malware-response automation |
+| [eh-idle-scan](eh-idle-scan/) | Ethical Hacking (UGR) | Nmap idle scan with pcaps |
+| [eh-badstore-web](eh-badstore-web/) | Ethical Hacking (UGR) | SQLi, cookie forgery, stored XSS, price tampering |
+| [netsec-radius-8021x](netsec-radius-8021x/) | Network Security (UGR) | FreeRADIUS PEAP/MSCHAPv2, auth log analysis |
+| [netsec-tls-sslstrip-hsts](netsec-tls-sslstrip-hsts/) | Network Security (UGR) | TLS 1.2/1.3, Bettercap SSL stripping, HSTS |
+| [os-linux-hardening](os-linux-hardening/) | OS Security (VU) | PAM, faillock, TOTP MFA, sudo, ACLs, attributes |
+| [soa-nextjs-attack-surface](soa-nextjs-attack-surface/) | Security of Applications (VU) | Go SAST + dependency scanner for Next.js |
 
 ## ATT&CK techniques covered
 
